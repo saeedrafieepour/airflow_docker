@@ -1,1 +1,4 @@
 logs/
+# Ignore MySQL data and sockets
+mysql_data/
+*.sock
